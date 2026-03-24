@@ -5,10 +5,10 @@ public class Comparar{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         Random gerador = new Random();
-        boolean repetição = true;
+        boolean repeticao = true;
         int quantidade;
         String td;
-        while(repetição == true){
+        while(repeticao == true){
             System.out.println("Digite o tipo do(s) dado(s) entre:");
             System.out.println("D20, D12, D10, D8, D6 ou D4");
             td = sc.nextString();
