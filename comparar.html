@@ -12,13 +12,22 @@
     <h1>
         <a href="index.html">GIRAR</a>
         <a href="comparar.html" class="ativo">COMPARAR</a>
+        <a href="passar.html">PASSAR</a>
     </h1>
 </header>
 
 <main>
     <div class="quantidade">
         <label>Quantidade de dados:</label>
-        <input type="number" min="1" value="1">
+        <input type="number" min="1" value="1" id="qtd">
+    </div>
+
+    <div class="opcoes">
+        <label>Modo:</label>
+        <select id="modo">
+            <option value="maior">Maior valor</option>
+            <option value="ordem">Comparação em ordem</option>
+        </select>
     </div>
 
     <div class="botoes">
@@ -29,14 +38,43 @@
         <button>D6</button>
         <button>D4</button>
     </div>
+    
+    <div class="modificador">
+        <label>Modificador:</label>
+        <select id="mod">
+            <option value="0">Nenhum</option>
+            <option value="5">+5</option>
+            <option value="10">+10</option>
+            <option value="15">+15</option>
+        </select>
+        <label>Bônus:</label>
+        <input type="number" id="bonus" placeholder="0">
+    </div>
+
+    <div class="desvantagem">
+        <label>Desvantagem:</label>
+        <select id="desv">
+            <option value="0">Nenhuma</option>
+            <option value="1">-1D</option>
+            <option value="2">-2D</option>
+            <option value="3">-3D</option>
+            <option value="4">-4D</option>
+        </select>
+
+        <label>Redução:</label>
+        <input type="number" id="reducao" placeholder="0">
+    </div>
 
     <div class="resultado">
         <h2>COMPARAÇÃO:</h2>
-        <div class="box">
-            <!-- Implementar aqui depois -->
+        <div class="box-container">
+            <div class="box" id="dadosBox"></div>
+            <div class="box" id="comparacaoBox"></div>
         </div>
     </div>
 </main>
+
+<script src="script.js"></script>
 
 </body>
 </html>

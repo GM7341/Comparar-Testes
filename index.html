@@ -12,6 +12,7 @@
     <h1>
         <a href="index.html" class="ativo">GIRAR</a>
         <a href="comparar.html">COMPARAR</a>
+        <a href="passar.html">PASSAR</a>
     </h1>
 </header>
 
@@ -30,11 +31,38 @@
         <button>D4</button>
     </div>
 
+    <div class="modificador">
+        <label>Modificador:</label>
+        <select id="mod">
+            <option value="0">Nenhum</option>
+            <option value="5">+5</option>
+            <option value="10">+10</option>
+            <option value="15">+15</option>
+        </select>
+        <label>Bônus:</label>
+        <input type="number" id="bonus" placeholder="0">
+    </div>
+    
+    <div class="desvantagem">
+        <label>Desvantagem:</label>
+        <select id="desv">
+            <option value="0">Nenhuma</option>
+            <option value="1">-1D</option>
+            <option value="2">-2D</option>
+            <option value="3">-3D</option>
+            <option value="4">-4D</option>
+        </select>
+        <label>Redução:</label>
+        <input type="number" id="reducao" placeholder="0">
+    </div>
+
     <div class="resultado">
         <h2>RESULTADOS:</h2>
         <div class="box"></div>
     </div>
 </main>
+
+<script src="script.js"></script>
 
 </body>
 </html> 
